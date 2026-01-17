@@ -89,3 +89,5 @@ typedef struct _IMAGE_DATA_DIRECTORY {
     uint32_t Size;
 } IMAGE_DATA_DIRECTORY, *PIMAGE_DATA_DIRECTORY;
 ```
+
+https://learn.dreamhack.io/777#1
